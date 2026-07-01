@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: oauth2demo
+
+  security.oauth2.client.registration.github:
+    client-id: Ov23liDNGfMNN9aFzugQ
+    client-secret: 1f44a9ff2c029a4256a466dec1de4587409dcda2
+    redirect-uri: http://localhost:8080/login/oauth2/code/github
+
+logging:
+  level:
+    org:
+      springframework:
+        security: TRACE
